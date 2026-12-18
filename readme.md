@@ -14,7 +14,7 @@ Well, CMS development is my specialty, but so is whatever my boss needs me to bu
 
 ## 🎤 Speaking & Community
 
-I'm also part of the WordPress community, participating in WordCamps and giving talks about web development, WordPress, and the things I've learned (sometimes the hard way) along the journey.
+I've attended WordCamps and had the opportunity to give a talk at one of them, sharing some of the things I've learned (sometimes the hard way) as a developer.
 
 I enjoy sharing knowledge, exchanging experiences, and learning from fellow developers.
 
